@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Circular Loader</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: rgb(38, 38, 62);
+            margin: 0;
+        }
+
+        .rightsection {
+            position: relative;
+            width: 150px;
+            height: 150px;
+        }
+
+        .rightsection img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .loader {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background: conic-gradient(
+                red 0deg 120deg,
+                green 120deg 240deg,
+                blue 240deg 360deg
+               
+            );
+            -webkit-mask: radial-gradient(transparent 55px, black 56px);
+            mask: radial-gradient(transparent 55px, black 56px);
+            animation: rotate 1.5s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="rightsection">
+        <img src="profilelogo.png" alt="Profile Picture">
+        <div class="loader"></div>
+    </div>
+
+</body>
+</html>

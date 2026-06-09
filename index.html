@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iamvivekyt</title>
+  <!DOCTYPE html>
+  <html lang="en">
+  
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Vivek Portfolio</title>
+  
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  
+      <style>
+          * {
+              margin: 0;
+              padding: 0;
+              box-sizing: border-box;
+          }
+  
+          body {
+              background-color: rgb(0, 0, 33);
+              color: white;
+              font-family: "Playfair Display", serif;
+              line-height: 1.6;
+          }
+  
+          nav {
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              padding: 1rem 2rem;
+              background: linear-gradient(135deg, rgba(0, 41, 112, 1) 0%, rgba(0, 0, 33, 1) 100%);
+              box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+              position: relative;
+          }
+  
+          nav .logo {
+              font-size: 1.8rem;
+              font-weight: bold;
+              color: white;
+          }
+  
+          nav ul {
+              display: flex;
+              list-style: none;
+          }
+  
+          nav ul li {
+              margin: 0 1.5rem;
+          }
+  
+          nav ul li a {
+              text-decoration: none;
+              color: white;
+              font-size: 1rem;
+          }
+  
+          nav ul li a:hover {
+              color: rgb(205, 205, 241);
+              text-decoration: underline;
+          }
+  
+          .toggle-nav {
+              display: none;
+              cursor: pointer;
+              font-size: 2rem;
+              color: white;
+          }
+  
+          @media (max-width: 768px) {
+              nav ul {
+                  display: none;
+                  flex-direction: column;
+                  background: rgba(0, 41, 112, 0.95);
+                  position: absolute;
+                  top: 70px;
+                  right: 0;
+                  width: 70%;
+                  height: 100vh;
+                  padding: 1rem;
+                  z-index: 100;
+                  border-left: 2px solid rgba(255, 255, 255, 0.2);
+              }
+  
+              nav ul.active {
+                  display: flex;
+              }
+  
+              .toggle-nav {
+                  display: block;
+              }
+  
+              nav ul li {
+                  margin: 1rem 0;
+              }
+          }
+  
+          .firstsection {
+              display: flex;
+              justify-content: space-around;
+              align-items: center;
+              padding: 5rem 2rem;
+              flex-wrap: wrap;
+          }
+  
+          .leftsection {
+              font-size: 2.5rem;
+              align-items: center;
+              text-align: left;
+              max-width: 400px;
+          }
+  
+          .leftsection .btn {
+              padding: 12px 24px;
+              background-color: #1e3167;
+              color: white;
+              border: 2px solid white;
+              border-radius: 8px;
+              font-size: 1rem;
+              cursor: pointer;
+              margin-right: 10px;
+              transition: background 0.3s;
+          }
+  
+          .leftsection .btn:hover {
+              background: white;
+              color: #1e3167;
+          }
+          .rightsection {
+            position: relative;
+
+            width: 150px;
+            height: 150px;
+        }
+
+        .rightsection img {
+            width: 250px;
+            height: 340px;
+            border-radius: 10%;
+            position: relative;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .loader {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background: conic-gradient(
+                red 0deg 120deg,
+                green 120deg 240deg,
+                blue 240deg 360deg
+            );
+            -webkit-mask: radial-gradient(transparent 55px, black 56px);
+            mask: radial-gradient(transparent 55px, black 56px);
+            animation: rotate 1.5s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    .secondsection {
+      max-width: 90vw;
+      margin: auto;
+    }
+
+    .box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px 0;
+    }
+
+    footer {
+      background-color: rgb(38, 38, 62);
+      padding: 20px;
+    }
+
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-evenly;
+    }
+
+    footer ul {
+      list-style: none;
+    }
+
+    .footer-rights {
+      text-align: center;
+      color: gray;
+      padding-top: 10px;
+    }
+    .social-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto; /* Centers the section horizontally */
+    text-align: center;
+    box-sizing: border-box;
+   
+}
+        .silver-play-button {
+            width: 100px;
+            height: 100px;
+            background: url('https://upload.wikimedia.org/wikipedia/commons/3/3f/Silver_Play_Button.png') no-repeat center/cover;
+            border-radius: 50%;
+            margin-bottom: 30px;
+            animation: bounce 1.5s infinite;
+        }
+        .card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.2));
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            animation: fadeInUp 1s ease-in-out;
+        }
+        .card:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+        .card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+        .card h3 {
+            margin: 10px 0;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .card p {
+            font-size: 16px;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+        .card a {
+            color: #ffcc00;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            padding: 10px 15px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            transition: background 0.3s ease-in-out;
+        }
+        .card a:hover {
+            background: rgba(255, 255, 255, 0.4);
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+  </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Vivek Portfolio</div>
+            <div class="toggle-nav">☰</div>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/">About</a></li>
+                <li><a href="/">Services</a></li>
+                <li><a href="/">Projects</a></li>
+                <li><a href="/">Contact</a></li>
+            </ul>
+        </nav>
+        <div onclick="window.location.href='social.html';" style="background-color: rgb(38, 38, 62); padding: 15px; text-align: center; font-size: 18px; font-family: Arial, sans-serif; display: flex; justify-content: center; align-items: center; flex-wrap: wrap; cursor: pointer; transition: all 0.3s ease-in-out; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); width: 100%; max-width: 600px; margin: 0 auto;">
+
+            <p style="margin: 0; flex: 1; font-size: 20px; line-height: 1.5; padding: 3px; font-weight: bold; transition: font-size 0.3s ease; 
+                     background-image: linear-gradient(45deg, red, green, blue); -webkit-background-clip: text; color: transparent;">
+                Connect with Us on Social Media!
+            </p>
+        </div>
+    </header>        
+        
+        <script>
+            // Add hover effects using JavaScript for responsiveness
+            const socialDiv = document.querySelector("div[onclick]");
+            socialDiv.addEventListener('mouseover', function() {
+                socialDiv.style.backgroundColor = 'rgb(50, 50, 75)';
+            });
+            socialDiv.addEventListener('mouseout', function() {
+                socialDiv.style.backgroundColor = 'rgb(38, 38, 62)';
+            });
+        
+            // Add hover animation on images (logos)
+            const logos = document.querySelectorAll('a img');
+            logos.forEach(logo => {
+                logo.addEventListener('mouseover', function() {
+                    logo.style.transform = 'scale(1.2)';
+                });
+                logo.addEventListener('mouseout', function() {
+                    logo.style.transform = 'scale(1)';
+                });
+            });
+        </script>
+        
+    
+      
+  <main>
+    <section class="firstsection">
+        <div class="leftsection">
+            <p>Hi, My name is <span class="purple">VIVEK</span></p>
+            <p>and I am a passionate</p>
+            <span id="element"></span>
+
+            <div class="buttons">
+                <button class="btn">Download Resume</button>
+                <button class="btn">Visit GitHub</button>
+            </div>
+        </div>
+        
+        <div class="rightsection">
+            <img src="sideprofile.png" alt="Profile Picture">
+            <div class="loader"></div>
+        </div>
+       </section>
+
+        <section class="secondsection" style="background: rgb(38, 38, 62); padding: 60px 20px; color: white;">
+            <div style="max-width: 1200px; margin: auto;">
+              <h2 style="color: #ffd700; text-align: center; font-size: 3rem; margin-bottom: 40px;">My Educational Journey</h2>
+          
+              <!-- Education Timeline -->
+              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-bottom: 60px;">
+                <div style="padding: 30px; background: #262d47; border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.3);">
+                  <h3 style="color: #00e6e6;">High School (10th) - 2021</h3>
+                  <p style="color: #d1d1e0;">Completed my 10th-grade studies with distinction, building a strong foundation in science and mathematics.</p>
+                </div>
+          
+                <div style="padding: 30px; background: #262d47; border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.3);">
+                  <h3 style="color: #ff66ff;">Senior Secondary (12th) - 2023</h3>
+                  <p style="color: #d1d1e0;">Specialized in Computer Science and Mathematics during my 12th-grade studies.</p>
+                </div>
+          
+                <div style="padding: 30px; background: #262d47; border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.3);">
+                  <h3 style="color: #ff9933;">B.Tech in Computer Science - 2027 (Ongoing)</h3>
+                  <p style="color: #d1d1e0;">Currently pursuing B.Tech with a focus on software development, data structures, and full-stack technologies.</p>
+                </div>
+              </div>
+          
+              <!-- Skills Section -->
+              <h2 style="color: #ffd700; text-align: center; font-size: 2.5rem; margin-bottom: 40px;">Technical Skills</h2>
+              
+              <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
+                <span style="padding: 10px 25px; background: linear-gradient(45deg, #1e90ff, #ff1493); color: white; border-radius: 25px; font-size: 1rem;">HTML</span>
+                <span style="padding: 10px 25px; background: linear-gradient(45deg, #ff1493, #1e90ff); color: white; border-radius: 25px; font-size: 1rem;">CSS</span>
+                <span style="padding: 10px 25px; background: linear-gradient(45deg, #1e90ff, #00fa9a); color: white; border-radius: 25px; font-size: 1rem;">JavaScript</span>
+                <span style="padding: 10px 25px; background: linear-gradient(45deg, #ff8c00, #ff1493); color: white; border-radius: 25px; font-size: 1rem;">React JS</span>
+                <span style="padding: 10px 25px; background: linear-gradient(45deg, #ff6347, #1e90ff); color: white; border-radius: 25px; font-size: 1rem;">Node.js</span>
+                <span style="padding: 10px 25px; background: linear-gradient(45deg, #00fa9a, #ff8c00); color: white; border-radius: 25px; font-size: 1rem;">Express.js</span>
+                <span style="padding: 10px 25px; background: linear-gradient(45deg, #00ced1, #ffa07a); color: white; border-radius: 25px; font-size: 1rem;">MongoDB</span>
+                <span style="padding: 10px 25px; background: linear-gradient(45deg, #ffa07a, #00fa9a); color: white; border-radius: 25px; font-size: 1rem;">C</span>
+                <span style="padding: 10px 25px; background: linear-gradient(45deg, #1e90ff, #00fa9a); color: white; border-radius: 25px; font-size: 1rem;">C++</span>
+                <span style="padding: 10px 25px; background: linear-gradient(45deg, #ff8c00, #00fa9a); color: white; border-radius: 25px; font-size: 1rem;">Java</span>
+              </div>
+            </div>
+          </section>
+          
+          <section class="social-section">
+            <div class="card">
+                <img src="youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.webp" alt="Modern Rajput Logo">
+                <h3>Modern Rajput</h3>
+                <p>Subscribers: 14k+</p>
+                <a href="https://youtube.com/@modernrajput" target="_blank">Visit Channel</a>
+            </div>
+            <div class="card">
+                <img src="png-clipart-ai-generated-youtube-shorts-logo-youtube-logo-youtube-shorts.png" alt="Ashadhi Shorts Logo">
+                <h3>Ashadhi Shorts</h3>
+                <p>Subscribers: 146K+</p>
+                <a href="https://www.youtube.com/@ashadhishorts/" target="_blank">Visit Channel</a>
+            </div>
+            <div class="card">
+                <img src="download.jpg" alt="Instagram Logo">
+                <h3>Instagram</h3>
+                <p>Followers: 18K+</p>
+                <a href="https://www.instagram.com/modernrajput82/" target="_blank">Visit Profile</a>
+            </div>
+        </section>
+
+
+  <footer>
+    <div class="footer">
+      <div class="footer-first">
+        <h3>Vivek Developer Portfolio</h3>
+      </div>
+      <div class="footer-second">
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Services</li>
+          <li>Contact</li>
+          <li>Other</li>
+        </ul>
+      </div>
+      <div class="footer-rights">
+        CopyRights &#xA9; www.modernrajput.com | All rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developer', 'Graphic Designer', 'App Developer', 'Youtuber', 'Video Creator', 'Video Editor', 'Web Designer'],
+      typeSpeed: 50,
+    });
+
+    function toggleMenu() {
+      document.querySelector('.right').classList.toggle('active');
+    }
+  </script>
+   <script>
+    const toggleNav = document.querySelector('.toggle-nav');
+    const navList = document.querySelector('nav ul');
+
+    toggleNav.addEventListener('click', () => {
+        navList.classList.toggle('active');
+    });
+</script>
+</body>
+</html>

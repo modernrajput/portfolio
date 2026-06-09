@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Showcase</title>
+    <style>
+        body {
+            background-color: rgb(38, 38, 62);
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+            overflow-x: hidden;
+        }
+        .social-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            max-width: 1200px;
+            text-align: center;
+        }
+        .silver-play-button {
+            width: 100px;
+            height: 100px;
+            background: url('https://upload.wikimedia.org/wikipedia/commons/3/3f/Silver_Play_Button.png') no-repeat center/cover;
+            border-radius: 50%;
+            margin-bottom: 30px;
+            animation: bounce 1.5s infinite;
+        }
+        .card {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.2));
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            animation: fadeInUp 1s ease-in-out;
+        }
+        .card:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+        }
+        .card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+        .card h3 {
+            margin: 10px 0;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .card p {
+            font-size: 16px;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+        .card a {
+            color: #ffcc00;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            padding: 10px 15px;
+            border-radius: 8px;
+            background: rgba(255, 255, 255, 0.2);
+            transition: background 0.3s ease-in-out;
+        }
+        .card a:hover {
+            background: rgba(255, 255, 255, 0.4);
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body>
+    <div class="silver-play-button"></div>
+    <h1>Welcome to My Social Media</h1>
+    <section class="social-section">
+        <div class="card">
+            <img src="youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.webp" alt="Modern Rajput Logo">
+            <h3>Modern Rajput</h3>
+            <p>Subscribers: 14k+</p>
+            <a href="https://youtube.com/@modernrajput" target="_blank">Visit Channel</a>
+        </div>
+        <div class="card">
+            <img src="png-clipart-ai-generated-youtube-shorts-logo-youtube-logo-youtube-shorts.png" alt="Ashadhi Shorts Logo">
+            <h3>Ashadhi Shorts</h3>
+            <p>Subscribers: 146K+</p>
+            <a href="https://www.youtube.com/@ashadhishorts/" target="_blank">Visit Channel</a>
+        </div>
+        <div class="card">
+            <img src="download.jpg" alt="Instagram Logo">
+            <h3>Instagram</h3>
+            <p>Followers: 18K+</p>
+            <a href="https://www.instagram.com/modernrajput82/" target="_blank">Visit Profile</a>
+        </div>
+    </section>
+</body>
+</html>
